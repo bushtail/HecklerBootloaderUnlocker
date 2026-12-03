@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Window xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:HecklerBootloaderUnlocker.Program.Localization"
+        x:Class="HecklerBootloaderUnlocker.Program.AdvancedSettingsWindow" Title="{loc:Localize AdvancedSettings}"
+        Icon="/Assets/g3p.ico" Width="540" Height="430" MinWidth="460" MinHeight="390"
+        ExtendClientAreaToDecorationsHint="True" WindowDecorations="Full" WindowStartupLocation="CenterOwner"
+        Background="Transparent" CanResize="False" Closing="OnClosing">
+    <Grid>
+        <ScrollViewer Margin="{Binding $parent[Window].WindowDecorationMargin}"
+                      Background="{DynamicResource SystemRegionBrush}">
+            <StackPanel Margin="28" Spacing="16">
+                <TextBlock Text="{loc:Localize AdvancedSettings}" FontSize="24" FontWeight="SemiBold" />
+
+                <Border Background="{DynamicResource SystemControlBackgroundBaseLowBrush}"
+                        BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}" BorderThickness="1"
+                        CornerRadius="4" Padding="16">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="{loc:Localize RelockBootloader}" FontSize="18" FontWeight="SemiBold" />
+                        <TextBlock Text="{loc:Localize RelockWarning}" TextWrapping="Wrap" />
+                        <TextBlock Text="{loc:Localize RelockStockRequirement}" FontWeight="SemiBold"
+                                   TextWrapping="Wrap" />
+
+                        <CheckBox x:Name="RelockConfirmation" Click="OnRelockConfirmationClick">
+                            <TextBlock Text="{loc:Localize RelockConfirmation}" TextWrapping="Wrap" MaxWidth="430" />
+                        </CheckBox>
+
+                        <Button x:Name="RestoreButton" Content="{loc:Localize RestoreStockFirmware}"
+                                Click="OnRestoreClick" HorizontalAlignment="Left" IsEnabled="False" />
+
+                        <!-- ReSharper disable once Xaml.StyleClassNotFound -->
+                        <Button x:Name="RelockButton" Content="{loc:Localize RelockBootloader}" Click="OnRelockClick"
+                                Classes="accent" HorizontalAlignment="Left" IsEnabled="False" />
+                    </StackPanel>
+                </Border>
+
+                <ProgressBar x:Name="ProgressBar" IsVisible="False" IsIndeterminate="True" />
+                <TextBlock x:Name="StatusText" Text="{loc:Localize AdvancedToolsRequirement}" Opacity="0.75"
+                           TextWrapping="Wrap" />
+            </StackPanel>
+        </ScrollViewer>
+        <Image Source="/Assets/g3p.png" Width="16" Height="16" Margin="12,7,0,0" HorizontalAlignment="Left"
+               VerticalAlignment="Top" IsHitTestVisible="False"
+               IsVisible="{Binding $parent[Window].IsExtendedIntoWindowDecorations}" />
+    </Grid>
+</Window>

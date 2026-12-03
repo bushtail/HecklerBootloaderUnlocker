@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>Heckler Bootloader Unlocker</value></data>
+  <data name="DeviceFirmware" xml:space="preserve"><value>UMIDIGI G3 Plus · V1.0_20240122</value></data>
+  <data name="IncludeMagisk" xml:space="preserve"><value>Include Magisk</value></data>
+  <data name="AcceptSdkLicense" xml:space="preserve"><value>I accept the Android SDK license</value></data>
+  <data name="ReadLicense" xml:space="preserve"><value>Read license</value></data>
+  <data name="PrepareFiles" xml:space="preserve"><value>Prepare files</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Open folder</value></data>
+  <data name="OpenUsbDriver" xml:space="preserve"><value>Open USB driver</value></data>
+  <data name="RootWithMagisk" xml:space="preserve"><value>Root with Magisk</value></data>
+  <data name="SendBootImage" xml:space="preserve"><value>Send boot image</value></data>
+  <data name="FlashPatchedImage" xml:space="preserve"><value>Flash patched image</value></data>
+  <data name="UnlockBootloader" xml:space="preserve"><value>Unlock bootloader</value></data>
+  <data name="BackupConfirmation" xml:space="preserve"><value>My phone is backed up. Unlocking may erase its data.</value></data>
+  <data name="CheckPhone" xml:space="preserve"><value>1. Check phone</value></data>
+  <data name="Unlock" xml:space="preserve"><value>2. Unlock</value></data>
+  <data name="Ready" xml:space="preserve"><value>Ready.</value></data>
+  <data name="AcceptSdkFirst" xml:space="preserve"><value>Accept the Android SDK license first.</value></data>
+  <data name="ConnectUnlockedPhone" xml:space="preserve"><value>Connect an unlocked G3 Plus with USB debugging.</value></data>
+  <data name="FilesReady" xml:space="preserve"><value>Files ready.</value></data>
+  <data name="ConfirmBackup" xml:space="preserve"><value>Confirm your phone is backed up first.</value></data>
+  <data name="StockPartitionsMatch" xml:space="preserve"><value>Stock partitions match. Restart Android, power off, then click Unlock.</value></data>
+  <data name="CheckingConnectedPhone" xml:space="preserve"><value>Checking the connected G3 Plus...</value></data>
+  <data name="PayloadSent" xml:space="preserve"><value>Payload sent. Restart the phone. Recovery may require a factory reset. Log: {0}</value></data>
+  <data name="PowerOffAgain" xml:space="preserve"><value>Power off and unplug again. Hold Volume Down while connecting USB.</value></data>
+  <data name="PatchBootInstructions" xml:space="preserve"><value>Open Magisk and patch Download/stock-boot.img. Then flash the patched image here.</value></data>
+  <data name="PhoneRebooting" xml:space="preserve"><value>Phone rebooting. Check Magisk for Installed.</value></data>
+  <data name="Working" xml:space="preserve"><value>Working...</value></data>
+  <data name="Cancelled" xml:space="preserve"><value>Cancelled.</value></data>
+  <data name="CouldNotStartTool" xml:space="preserve"><value>Could not start {0}.</value></data>
+  <data name="ToolFailed" xml:space="preserve"><value>{0} failed. {1}</value></data>
+  <data name="ConnectOnePhone" xml:space="preserve"><value>Connect and authorize one phone over USB.</value></data>
+  <data name="UnsafePlatformToolsPath" xml:space="preserve"><value>Unsafe path in Android Platform Tools archive.</value></data>
+  <data name="PlatformToolsMissing" xml:space="preserve"><value>Android Platform Tools archive lacks adb.exe or fastboot.exe.</value></data>
+  <data name="PlatformToolsReady" xml:space="preserve"><value>Android adb and fastboot are ready.</value></data>
+  <data name="ToolArchiveMissingFile" xml:space="preserve"><value>Tool archive is missing {0}.</value></data>
+  <data name="TransportReady" xml:space="preserve"><value>SPRD transport and BootROM payload verified.</value></data>
+  <data name="UsingExistingDownload" xml:space="preserve"><value>Using verified existing download: {0}</value></data>
+  <data name="UsingCachedDownload" xml:space="preserve"><value>Using verified cached {0}</value></data>
+  <data name="WrongResumeOffset" xml:space="preserve"><value>Server returned the wrong resume offset for {0}.</value></data>
+  <data name="Downloading" xml:space="preserve"><value>Downloading {0}</value></data>
+  <data name="DownloadingProgress" xml:space="preserve"><value>Downloading {0}: {1:N0} MiB</value></data>
+  <data name="Verifying" xml:space="preserve"><value>Verifying {0}...</value></data>
+  <data name="DownloadVerificationFailed" xml:space="preserve"><value>Downloaded {0} failed its size or SHA-256 check.</value></data>
+  <data name="Verified" xml:space="preserve"><value>Verified {0}</value></data>
+  <data name="WindowsOnly" xml:space="preserve"><value>This package currently does not support non-Windows devices.</value></data>
+  <data name="SdkLicenseRequired" xml:space="preserve"><value>Accept Google's Android SDK license before downloading Android Platform Tools.</value></data>
+  <data name="UnexpectedPatchedBootSize" xml:space="preserve"><value>Unexpected patched boot image size.</value></data>
+  <data name="PatchedBootHeaderMismatch" xml:space="preserve"><value>Patched boot header does not match stock firmware.</value></data>
+  <data name="PatchedBootKernelMismatch" xml:space="preserve"><value>Patched boot kernel differs from stock.</value></data>
+  <data name="StockRamdiskNotPatched" xml:space="preserve"><value>The stock ramdisk was not patched.</value></data>
+  <data name="HashMismatch" xml:space="preserve"><value>SHA-256 mismatch for {0}.</value></data>
+  <data name="FirmwareMissingPac" xml:space="preserve"><value>Firmware archive is missing its PAC file.</value></data>
+  <data name="InvalidPacEntryCount" xml:space="preserve"><value>Invalid PAC entry count.</value></data>
+  <data name="InvalidPacBounds" xml:space="preserve"><value>Invalid PAC bounds for {0}.</value></data>
+  <data name="FirmwareImagesMissing" xml:space="preserve"><value>Required firmware images are missing or duplicated.</value></data>
+  <data name="PrepareWithMagisk" xml:space="preserve"><value>Prepare files with Magisk enabled first.</value></data>
+  <data name="InstallingMagisk" xml:space="preserve"><value>Installing Magisk...</value></data>
+  <data name="SendingStockBoot" xml:space="preserve"><value>Sending stock boot...</value></data>
+  <data name="StockBootVerificationFailed" xml:space="preserve"><value>The stock boot image on the phone failed verification.</value></data>
+  <data name="PhoneOrSlotChanged" xml:space="preserve"><value>The phone or active boot slot changed.</value></data>
+  <data name="OneMagiskImageRequired" xml:space="preserve"><value>Keep exactly one new Magisk image in Download.</value></data>
+  <data name="CheckingPatchedBoot" xml:space="preserve"><value>Checking patched boot...</value></data>
+  <data name="RebootingFastbootd" xml:space="preserve"><value>Rebooting into fastbootd...</value></data>
+  <data name="FlashingBoot" xml:space="preserve"><value>Flashing boot...</value></data>
+  <data name="StockFirmwareRequired" xml:space="preserve"><value>This flow requires the G3 Plus stock January 2024 firmware.</value></data>
+  <data name="BootloaderMustBeUnlocked" xml:space="preserve"><value>The bootloader must already be unlocked.</value></data>
+  <data name="ActiveSlotUnknown" xml:space="preserve"><value>Could not identify the active boot slot.</value></data>
+  <data name="FastbootTimeout" xml:space="preserve"><value>Fastbootd did not respond. Reboot the phone and try again.</value></data>
+  <data name="UnexpectedFastbootValue" xml:space="preserve"><value>Unexpected fastboot {0}. Reboot the phone and try again.</value></data>
+  <data name="CouldNotStartTransport" xml:space="preserve"><value>Could not start spd_dump.exe.</value></data>
+  <data name="TransportTimeout" xml:space="preserve"><value>The download port did not finish within eight minutes.</value></data>
+  <data name="ConnectLockedPhone" xml:space="preserve"><value>Connect a locked G3 Plus with USB debugging enabled.</value></data>
+  <data name="PowerOffAndConnect" xml:space="preserve"><value>Power off and unplug. Hold Volume Down while connecting USB.</value></data>
+  <data name="PreflightFailed" xml:space="preserve"><value>Read-only preflight failed or slot A was not active.</value></data>
+  <data name="SmlNotSent" xml:space="preserve"><value>SML was not sent. Transport exit {0}. See {1}.</value></data>
+  <data name="PrepareUnlockFilesFirst" xml:space="preserve"><value>Prepare unlock files first.</value></data>
+  <data name="UnlockAssetMismatch" xml:space="preserve"><value>Unlock asset mismatch: {0}.</value></data>
+  <data name="PartitionBackupMissing" xml:space="preserve"><value>Partition backup is missing.</value></data>
+  <data name="PartitionDiffers" xml:space="preserve"><value>{0} differs from stock firmware.</value></data>
+  <data name="FirmwareMismatch" xml:space="preserve"><value>Firmware mismatch: {0}.</value></data>
+  <data name="UnexpectedFdl1Length" xml:space="preserve"><value>Unexpected FDL1 length.</value></data>
+  <data name="UnexpectedUbootLength" xml:space="preserve"><value>Unexpected U-Boot length.</value></data>
+  <data name="GeneratedImageMismatch" xml:space="preserve"><value>Generated image mismatch: {0}.</value></data>
+  <data name="Arm64BranchOutOfRange" xml:space="preserve"><value>ARM64 branch out of range.</value></data>
+  <data name="UnexpectedFirmwareInstruction" xml:space="preserve"><value>Unexpected firmware instruction at 0x{0:X}.</value></data>
+</root>

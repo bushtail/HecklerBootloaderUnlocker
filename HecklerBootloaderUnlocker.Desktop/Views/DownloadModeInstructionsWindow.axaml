@@ -1,0 +1,38 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:HecklerBootloaderUnlocker.Desktop.Extensions"
+        x:Class="HecklerBootloaderUnlocker.Desktop.Views.DownloadModeInstructionsWindow"
+        Title="{loc:Localize DownloadModeTitle}"
+        Icon="/Assets/g3p.ico"
+        Width="460"
+        Height="290"
+        CanResize="False"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner"
+        ExtendClientAreaToDecorationsHint="True"
+        WindowDecorations="Full">
+    <Grid Margin="{Binding $parent[Window].WindowDecorationMargin}">
+        <Grid RowDefinitions="*,Auto" Margin="24">
+            <TextBlock Grid.Row="0"
+                       Text="{loc:Localize DownloadModeInstructions}"
+                       TextWrapping="Wrap"
+                       VerticalAlignment="Center"
+                       FontSize="15"
+                       LineHeight="24" />
+            <Button Grid.Row="1"
+                    Content="{loc:Localize Ok}"
+                    HorizontalAlignment="Right"
+                    MinWidth="96"
+                    IsDefault="True"
+                    Click="OnOk" />
+        </Grid>
+        <Image Source="/Assets/g3p.png"
+               Width="18"
+               Height="18"
+               Margin="10,0,0,0"
+               HorizontalAlignment="Left"
+               VerticalAlignment="Top"
+               IsHitTestVisible="False"
+               IsVisible="{Binding $parent[Window].IsExtendedIntoWindowDecorations}" />
+    </Grid>
+</Window>

@@ -1,0 +1,26 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:HecklerBootloaderUnlocker.Desktop.Extensions"
+        x:Class="HecklerBootloaderUnlocker.Desktop.Views.SDKLicenseWindow"
+        Title="{loc:Localize AndroidSdkLicenseTitle}"
+        Icon="/Assets/g3p.ico"
+        Width="500"
+        Height="260"
+        CanResize="False"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner"
+        ExtendClientAreaToDecorationsHint="True"
+        WindowDecorations="Full">
+    <Grid Margin="{Binding $parent[Window].WindowDecorationMargin}">
+        <Grid RowDefinitions="*,Auto" Margin="24">
+            <TextBlock Grid.Row="0" Text="{loc:Localize AndroidSdkLicensePrompt}" TextWrapping="Wrap" VerticalAlignment="Center" FontSize="15" LineHeight="24" />
+            <Grid Grid.Row="1" ColumnDefinitions="Auto,*,Auto,Auto">
+                <Button Grid.Column="0" Content="{loc:Localize Deny}" Click="OnDeny" MinWidth="96" />
+                <Button Grid.Column="2" Content="{loc:Localize License}" Click="OnLicense" MinWidth="96" />
+                <!-- ReSharper disable once Xaml.StyleClassNotFound -->
+                <Button Grid.Column="3" Content="{loc:Localize Accept}" Click="OnAccept" Classes="accent" MinWidth="96" Margin="8,0,0,0" />
+            </Grid>
+        </Grid>
+        <Image Source="/Assets/g3p.png" Width="18" Height="18" Margin="10,0,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" IsHitTestVisible="False" IsVisible="{Binding $parent[Window].IsExtendedIntoWindowDecorations}" />
+    </Grid>
+</Window>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Window xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:HecklerBootloaderUnlocker.Desktop.Extensions"
+        x:Class="HecklerBootloaderUnlocker.Desktop.Views.MainWindow" Title="{loc:Localize AppTitle}" Icon="/Assets/g3p.ico"
+        Width="600" Height="420" MinWidth="450" MinHeight="360" ExtendClientAreaToDecorationsHint="True"
+        WindowDecorations="Full" Background="Transparent">
+    <Grid>
+        <ScrollViewer Margin="{Binding $parent[Window].WindowDecorationMargin}"
+                      Background="{DynamicResource SystemRegionBrush}">
+            <StackPanel Margin="28" Spacing="16">
+                <StackPanel Spacing="4">
+                    <TextBlock Text="{loc:Localize AppTitle}" FontSize="24" FontWeight="SemiBold" />
+                    <TextBlock Text="{loc:Localize DeviceFirmware}" Opacity="0.75" />
+                </StackPanel>
+
+                <CheckBox x:Name="MagiskCheck" Content="{loc:Localize IncludeMagisk}" />
+
+                <WrapPanel>
+                    <CheckBox x:Name="SdkLicenseCheck" Content="{loc:Localize AcceptSdkLicense}" />
+                    <Button Content="{loc:Localize ReadLicense}" Click="OnReadLicenseClick" Margin="12,0,0,0" />
+                </WrapPanel>
+
+                <WrapPanel>
+                    <!-- ReSharper disable once Xaml.StyleClassNotFound -->
+                    <Button x:Name="PrepareButton" Content="{loc:Localize PrepareFiles}" Click="OnPrepareClick"
+                            Classes="accent" />
+                    <Button x:Name="CancelButton" Content="{loc:Localize Cancel}" Click="OnCancelClick"
+                            IsEnabled="False" Margin="8,0,0,0" />
+                    <Button Content="{loc:Localize OpenFolder}" Click="OnOpenFolderClick" Margin="8,0,0,0" />
+                    <Button x:Name="DriverButton" Content="{loc:Localize OpenUsbDriver}" Click="OnDriverClick"
+                            IsEnabled="False" Margin="8,0,0,0" />
+                    <Button x:Name="AdvancedButton" Content="{loc:Localize AdvancedSettings}"
+                            Click="OnAdvancedSettingsClick" Margin="8,0,0,0" />
+                </WrapPanel>
+
+                <StackPanel x:Name="RootActions" Spacing="8" IsVisible="False">
+                    <TextBlock Text="{loc:Localize RootWithMagisk}" FontWeight="SemiBold" />
+                    <WrapPanel>
+                        <Button x:Name="SendButton" Content="{loc:Localize SendBootImage}" Click="OnSendClick" />
+                        <Button x:Name="FlashButton" Content="{loc:Localize FlashPatchedImage}" Click="OnFlashClick"
+                                IsEnabled="False" Margin="8,0,0,0" />
+                    </WrapPanel>
+                </StackPanel>
+
+                <StackPanel x:Name="UnlockActions" Spacing="8" IsVisible="False">
+                    <TextBlock Text="{loc:Localize UnlockBootloader}" FontWeight="SemiBold" />
+                    <CheckBox x:Name="BackupCheck" Content="{loc:Localize BackupConfirmation}" />
+                    <WrapPanel>
+                        <Button x:Name="PreflightButton" Content="{loc:Localize CheckPhone}" Click="OnPreflightClick" />
+                        <Button x:Name="UnlockButton" Content="{loc:Localize Unlock}" Click="OnUnlockClick"
+                                IsEnabled="False" Margin="8,0,0,0" />
+                    </WrapPanel>
+                </StackPanel>
+
+                <ProgressBar x:Name="ProgressBar" Minimum="0" Maximum="100" IsVisible="False" />
+                <TextBlock x:Name="StatusText" Text="{loc:Localize Ready}" Opacity="0.75" TextWrapping="Wrap" />
+            </StackPanel>
+        </ScrollViewer>
+        <Image Source="/Assets/g3p.png" Width="16" Height="16" Margin="12,7,0,0" HorizontalAlignment="Left"
+               VerticalAlignment="Top" IsHitTestVisible="False"
+               IsVisible="{Binding $parent[Window].IsExtendedIntoWindowDecorations}" />
+    </Grid>
+</Window>
